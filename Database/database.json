@@ -1,0 +1,14 @@
+{
+  "_notice": "Template/seed structure only. Production data is stored in Supabase, not this Vercel filesystem file.",
+  "users": [],
+  "point_transactions": [],
+  "game_sessions": [],
+  "game_configs": {
+    "tictactoe": {
+      "easy": {"win": 10, "draw": 3, "loss": 0},
+      "normal": {"win": 20, "draw": 5, "loss": 0},
+      "hard": {"win": 35, "draw": 10, "loss": 0},
+      "friend": {"win": 0, "draw": 0, "loss": 0}
+    }
+  }
+}
