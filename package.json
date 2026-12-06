@@ -1,0 +1,10 @@
+{
+  "name": "xtx-game-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XTX Game Center - Vercel + Supabase",
+  "engines": {"node": ">=20"},
+  "scripts": {"dev": "vercel dev"},
+  "dependencies": {"@supabase/supabase-js": "^2.49.1", "bcryptjs": "^2.4.3", "jose": "^5.9.6"},
+  "devDependencies": {"vercel": "^39.2.2"}
+}
