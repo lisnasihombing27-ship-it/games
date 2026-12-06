@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "rewrites": [
+    {"source": "/", "destination": "/index.html"},
+    {"source": "/games/tic-tac-toe", "destination": "/Games/tic-tac-toe.html"}
+  ]
+}
