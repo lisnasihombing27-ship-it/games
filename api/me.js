@@ -1,0 +1,2 @@
+const { db,json,method,auth }=require('./_lib/core');
+module.exports=async(req,res)=>{if(!method(req,res,['GET']))return;try{const u=await auth(req);const {data,error}=await db().from('users').select('id,username,total_points,total_wins,total_matches,created_at').eq('id',u.id).single();if(error)return json(res,404,{error:'Akun tidak ditemukan.'});return json(res,200,{user:data});}catch(e){return json(res,e.message==='AUTH_REQUIRED'?401:500,{error:e.message==='AUTH_REQUIRED'?'Silakan login.':e.message});}};
